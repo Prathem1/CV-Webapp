@@ -26,18 +26,6 @@ const Navbar = () => {
             menuOpen ? "max-h-[400px]" : "max-h-0"
           } md:max-h-none md:bg-transparent`}
         >
-          <li className="md:ml-6 ml-5 mt-4 md:mt-0">
-            <a href="noni index.html" onClick={closeMenu} className="text-white font-semibold block py-2 hover:bg-gray-600 rounded-full px-4">Home</a>
-          </li>
-          <li className="md:ml-6 ml-5">
-            <a href="About index.html" onClick={closeMenu} className="text-white font-semibold block py-2 hover:bg-gray-600 rounded-full px-4">Education</a>
-          </li>
-          <li className="md:ml-6 ml-5">
-            <a href="#target-section" onClick={closeMenu} className="text-white font-semibold block py-2 hover:bg-gray-600 rounded-full px-4">Contact</a>
-          </li>
-          <li className="md:ml-6 ml-5">
-            <a href="Service index.html" onClick={closeMenu} className="text-white font-semibold block py-2 hover:bg-gray-600 rounded-full px-4">Services</a>
-          </li>
           {/* CV Button */}
           <li className="md:ml-10 ml-5 mb-4 md:mb-0">
   {/* Mobile Button (Visible only on mobile) */}
@@ -47,7 +35,7 @@ const Navbar = () => {
 
   {/* Desktop Button (Visible only on desktop) */}
   <button className="hidden md:block bg-black text-white font-bold px-6 py-2.5 rounded-full shadow hover:opacity-90 transition">
-    <a href="Page1R index.html">Generate CV</a>
+ <a href="/custom-pages/Page1R index.html">Generate CV</a>
   </button>
 </li>
 
